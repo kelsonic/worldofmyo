@@ -1,0 +1,13 @@
+{
+  "name": "worldofmyo",
+  "private": true,
+  "description": "World of Myo: a cozy fantasy RPG you play free in your browser.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "wrangler dev -c wrangler.dev.toml",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.166.0"
+  }
+}

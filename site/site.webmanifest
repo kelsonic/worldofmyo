@@ -1,0 +1,29 @@
+{
+ "name": "World of Myo",
+ "short_name": "Myo",
+ "description": "A cozy fantasy RPG you play free in your browser.",
+ "start_url": "/play/",
+ "scope": "/",
+ "display": "fullscreen",
+ "orientation": "landscape",
+ "background_color": "#1b1238",
+ "theme_color": "#1b1238",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

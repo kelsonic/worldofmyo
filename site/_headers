@@ -1,0 +1,25 @@
+/*
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+
+/assets/*
+  Cache-Control: public, max-age=604800
+
+/
+  Cache-Control: public, max-age=300
+/world/
+  Cache-Control: public, max-age=300
+/guide/
+  Cache-Control: public, max-age=300
+/about/
+  Cache-Control: public, max-age=300
+/faq/
+  Cache-Control: public, max-age=300
+/press/
+  Cache-Control: public, max-age=300
+/privacy/
+  Cache-Control: public, max-age=300
+/terms/
+  Cache-Control: public, max-age=300
