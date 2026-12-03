@@ -4,6 +4,8 @@ A cozy fantasy RPG you play free in your browser. Explore the Vale as a Myo, col
 
 **Play it:** https://worldofmyo.com/play/
 
+World of Myo was inspired by my brilliant niece. At age 10, she wrote a novel of more than 50 pages, and she wanted it to be a game she could play. This is that game.
+
 ## Run it locally
 
 You need Node.js 18 or newer.
